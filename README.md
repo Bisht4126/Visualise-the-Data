@@ -34,3 +34,7 @@ A Power BI dashboard was created to display important KPIs and visual insights f
 
 ## Conclusion
 This project helped me understand how to analyse data, create meaningful visualisations and present insights through a Power BI dashboard.
+
+## Dashboard Preview
+
+![Netflix Dashboard](Netflix_Dashboard_Screenshot.png)
